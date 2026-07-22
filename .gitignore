@@ -1,0 +1,20 @@
+# PlatformIO build output
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Arduino IDE
+*.elf
+*.hex
+*.bin
+*.map
+
+# Editor files
+.vscode/
+*.swp
+*~
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
